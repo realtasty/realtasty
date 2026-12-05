@@ -6,6 +6,8 @@ I do security research as a hobby. Lately that's meant digging through self-host
 
 | Project | Issue | Advisory |
 | --- | --- | --- |
+| Wizarr | Protect Wizard Access bypass through the Referer header | [GHSA-h8cr-rj4j-rpq6](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-h8cr-rj4j-rpq6) |
+| Remux | Authenticated users can change another account's avatar and display preferences | [GHSA-hm68-gmrm-vj3f](https://github.com/lostb1t/remux/security/advisories/GHSA-hm68-gmrm-vj3f) |
 | Endurain | Public activity laps expose heart rate, power and cadence despite privacy flags | [GHSA-7cwv-fj44-27vx](https://github.com/endurain-project/endurain/security/advisories/GHSA-7cwv-fj44-27vx) |
 | DBackup | Read-only API key can send a stored SSH password to a caller-chosen host | [GHSA-xfw2-4542-cvr6](https://github.com/Skyfay/DBackup/security/advisories/GHSA-xfw2-4542-cvr6) |
 | R2 Manager Worker | Forged Origin header bypasses app authentication on unprotected Worker hostnames | [GHSA-p483-22hw-9vjv](https://github.com/neverinfamous/R2-Manager-Worker/security/advisories/GHSA-p483-22hw-9vjv) |
