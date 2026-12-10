@@ -6,6 +6,7 @@ I do security research as a hobby. Lately that's meant digging through self-host
 
 | Project | Issue | Advisory |
 | --- | --- | --- |
+| HitKeep | Team administrators could change a team owner's role | [GHSA-xhhf-69gx-mh36](https://github.com/HitKeep/hitkeep/security/advisories/GHSA-xhhf-69gx-mh36) |
 | Wizarr | Protect Wizard Access bypass through the Referer header | [GHSA-h8cr-rj4j-rpq6](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-h8cr-rj4j-rpq6) |
 | Remux | Authenticated users can change another account's avatar and display preferences | [GHSA-hm68-gmrm-vj3f](https://github.com/lostb1t/remux/security/advisories/GHSA-hm68-gmrm-vj3f) |
 | Endurain | Public activity laps expose heart rate, power and cadence despite privacy flags | [GHSA-7cwv-fj44-27vx](https://github.com/endurain-project/endurain/security/advisories/GHSA-7cwv-fj44-27vx) |
