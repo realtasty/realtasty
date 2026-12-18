@@ -6,6 +6,8 @@ I do security research as a hobby. Lately that's meant digging through self-host
 
 | Project | Issue | Advisory |
 | --- | --- | --- |
+| Scrypted | Previous API token remains valid after password change until restart | [GHSA-3874-cq6j-939p](https://github.com/koush/scrypted/security/advisories/GHSA-3874-cq6j-939p) |
+| Opengist | Cross-site request can unlink an OAuth login and lock out its user | [GHSA-r94p-cgwr-fq9w](https://github.com/thomiceli/opengist/security/advisories/GHSA-r94p-cgwr-fq9w) |
 | HitKeep | Team administrators could change a team owner's role | [GHSA-xhhf-69gx-mh36](https://github.com/HitKeep/hitkeep/security/advisories/GHSA-xhhf-69gx-mh36) |
 | Wizarr | Protect Wizard Access bypass through the Referer header | [GHSA-h8cr-rj4j-rpq6](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-h8cr-rj4j-rpq6) |
 | Remux | Authenticated users can change another account's avatar and display preferences | [GHSA-hm68-gmrm-vj3f](https://github.com/lostb1t/remux/security/advisories/GHSA-hm68-gmrm-vj3f) |
