@@ -6,6 +6,9 @@ I do security research as a hobby. Lately that's meant digging through self-host
 
 | Project | Issue | Advisory |
 | --- | --- | --- |
+| Homeio | Accepted requests from other apps on the same server | [GHSA-783g-7xp8-q8qx](https://github.com/doctor-io/homeio/security/advisories/GHSA-783g-7xp8-q8qx) |
+| Tianji | Read-only member can run workspace workers | [GHSA-8wxx-2m67-ggfv](https://github.com/msgbyte/tianji/security/advisories/GHSA-8wxx-2m67-ggfv) |
+| Django Files | Cross-user private album details and sharing passwords exposed | [GHSA-mpp6-3c56-fwm8](https://github.com/django-files/django-files/security/advisories/GHSA-mpp6-3c56-fwm8) |
 | Scrypted | Previous API token remains valid after password change until restart | [GHSA-3874-cq6j-939p](https://github.com/koush/scrypted/security/advisories/GHSA-3874-cq6j-939p) |
 | Opengist | Cross-site request can unlink an OAuth login and lock out its user | [GHSA-r94p-cgwr-fq9w](https://github.com/thomiceli/opengist/security/advisories/GHSA-r94p-cgwr-fq9w) |
 | HitKeep | Team administrators could change a team owner's role | [GHSA-xhhf-69gx-mh36](https://github.com/HitKeep/hitkeep/security/advisories/GHSA-xhhf-69gx-mh36) |
