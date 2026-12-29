@@ -39,3 +39,4 @@ I do security research as a hobby. Lately that's meant digging through self-host
 | CommaFeed | Cross-user category reference | [GHSA-g768-j372-vq35](https://github.com/Athou/commafeed/security/advisories/GHSA-g768-j372-vq35) |
 | OpenBudgeteer | Logout does not revoke a copied authentication cookie | [GHSA-rrjg-wp5v-r32j](https://github.com/TheAxelander/OpenBudgeteer/security/advisories/GHSA-rrjg-wp5v-r32j) |
 | clientst0r | Read-only members could change network configuration baselines and collection settings | [GHSA-m4vq-m69h-fr4x](https://github.com/agit8or1/clientst0r/security/advisories/GHSA-m4vq-m69h-fr4x) |
+| Yamtrack | Calendar subscription token also authorizes unauthenticated media webhook writes | [GHSA-r4ff-5jvh-2fx4](https://github.com/FuzzyGrim/Yamtrack/security/advisories/GHSA-r4ff-5jvh-2fx4) |
